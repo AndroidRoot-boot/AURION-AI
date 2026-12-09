@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "AURION AI",
+    "slug": "aurion-ai",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.aurionai.app",
+      "versionCode": 101,
+      "adaptiveIcon": {
+        "backgroundColor": "#090711"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.aurionai.app",
+      "buildNumber": "101"
+    }
+  }
+}
